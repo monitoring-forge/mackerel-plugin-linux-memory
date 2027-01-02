@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.0.12](https://github.com/monitoring-forge/mackerel-plugin-linux-memory/compare/v0.0.11...v0.0.12) - 2027-01-02
+
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-linux-memory/pull/47
+
 ## [v0.0.11](https://github.com/monitoring-forge/mackerel-plugin-linux-memory/compare/v0.0.10...v0.0.11) - 2026-12-29
 
 - ci: bump the dependencies group with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-linux-memory/pull/37
